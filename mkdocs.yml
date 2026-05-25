@@ -1,0 +1,8 @@
+site_name: Mon Projet PFE
+docs_dir: docs
+theme:
+  name: material
+use_directory_urls: false
+nav:
+  - Accueil: index.md
+  - Annexes: annexes.md
